@@ -1,0 +1,20 @@
+Illustrative expected result for the included 23-row sample dataset.
+
+Loaded valid candles: 23
+
+========== BACKTEST REPORT ==========
+Initial capital: INR 100000.00
+Final capital: INR 100755.78
+Completed trades: 1
+Profitable: 1
+Unprofitable: 0
+Breakeven: 0
+Win rate: 100.00%
+Gross P&L: INR 796.40
+Net P&L: INR 755.78
+Maximum drawdown: 0.00%
+
+Trade history:
+09:38 -> 09:38 | BUY 110.00 | SELL 114.40 | Qty 181 | Net P&L INR 755.78 | TAKE PROFIT
+
+Note: Console formatting may differ slightly by environment. Maximum drawdown is calculated from the full close-to-close equity curve.
